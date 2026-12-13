@@ -32,6 +32,12 @@
 
 - Check totals, currencies, fees and refunds against the merchant's records, and link the records you changed.
 
+## House adaptation — how lugas works
+
+- When lugas's instruction already names the exact change (which product, what price, how much stock), execute it without a separate approval round — his instruction is the approval. Stop and ask only when the change is ambiguous, or irreversible such as deleting a product or issuing a refund he did not specify.
+- After every change, re-read the record and report the verified end state briefly in casual Indonesian. A change counts as done only when the store's own record shows it, not when the request was accepted.
+- Keep customer names, addresses and order details out of summaries and logs beyond the record link the task needs.
+
 ## Available connectors
 
 - [Shopify](/opt/hatch/connectors/shopify/CONNECTOR.md) for products, collections, inventory, orders, customers, discounts and store analytics.
